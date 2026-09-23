@@ -40,11 +40,13 @@ directory in this order:
    ordinary `npm install counterparts` finds it once counterparts lists it as a
    dependency.
 
-The model's name in a store's identity tag (`potion-base-8M@256`) comes from the
-`counterparts.model` field of this package's `package.json`. **If the table ever
-changes, that name changes with it** — a vector's generation is part of its
-identity, and a store rebuilds its vectors when the name it recorded differs
-from the one it is given.
+**The identity comes from the bytes, not from this package.** At every load
+counterparts computes the sha256 of both files; if this `package.json` declares
+them (`counterparts.sha256`) they must match, or the table is refused by name
+(`HASH_MISMATCH`). The pair of hashes is what names the table in a store's tag
+(`potion-base-8M@256`, from counterparts' own list of known tables) — so the same
+two files give the same identity however they are found, and a changed table can
+never pass for this one. `counterparts.model` is a display label only.
 
 ## How a text becomes a vector
 
