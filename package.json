@@ -1,0 +1,36 @@
+{
+  "name": "counterparts-model-potion",
+  "version": "0.1.0",
+  "description": "The potion-base-8M static embedding table (MinishLab, MIT) packaged for counterparts' keyless semantic recall. Data only: no code, no scripts.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mlapeter/counterparts-model-potion.git"
+  },
+  "homepage": "https://huggingface.co/minishlab/potion-base-8M",
+  "keywords": [
+    "counterparts",
+    "embeddings",
+    "static-embeddings",
+    "model2vec",
+    "potion"
+  ],
+  "files": [
+    "model.safetensors",
+    "vocab.txt",
+    "LICENSE",
+    "README.md"
+  ],
+  "counterparts": {
+    "model": "potion-base-8M",
+    "source": "https://huggingface.co/minishlab/potion-base-8M",
+    "revision": "bf8b056651a2c21b8d2565580b8569da283cab23",
+    "tensor": "embeddings",
+    "dtype": "F32",
+    "shape": [29528, 256],
+    "sha256": {
+      "model.safetensors": "f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2",
+      "vocab.txt": "1394523a67ddd404a825428018c0582a6998bcfa044ecbcbf1f4d71adb94c61c"
+    }
+  }
+}
